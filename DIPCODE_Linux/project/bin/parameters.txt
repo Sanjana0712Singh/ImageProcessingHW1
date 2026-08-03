@@ -1,0 +1,22 @@
+snowman.pgm snowman_base.pgm 1 200 200 400 rotate 0
+snowman.pgm snowman_rot90.pgm 1 200 200 400 rotate 90
+snowman.pgm snowman_rot180.pgm 1 200 200 400 rotate 180
+snowman.pgm snowman_rot270.pgm 1 200 200 400 rotate 270
+snowman.pgm snowman_sc2_rot90.pgm 1 200 200 400 scale 2.0 90
+snowman.pgm snowman_sc2_rot180.pgm 1 200 200 400 scale 2.0 180
+snowman.pgm snowman_sc2_rot270.pgm 1 200 200 400 scale 2.0 270
+snowman.pgm snowman_br40_rot90.pgm 1 200 200 400 brightnessRotate 40 90
+snowman.pgm snowman_br40_rot180.pgm 1 200 200 400 brightnessRotate 40 180
+snowman.pgm snowman_br40_rot270.pgm 1 200 200 400 brightnessRotate 40 270
+snowman.pgm snowman_sc1p5.pgm 1 200 200 400 scale 1.5 0
+minecraft.ppm mine_base.ppm 1 1000 500 400 colorModify 1.0 0 0
+minecraft.ppm mine_rot30.ppm 1 1000 500 400 colorModify 1.0 0 30
+minecraft.ppm mine_rot120.ppm 1 1000 500 400 colorModify 1.0 0 120
+minecraft.ppm mine_rot210.ppm 1 1000 500 400 colorModify 1.0 0 210
+minecraft.ppm mine_mult90.ppm 1 1000 500 400 colorModify 1.5 0 90
+minecraft.ppm mine_mult180.ppm 1 1000 500 400 colorModify 1.5 0 180
+minecraft.ppm mine_mult270.ppm 1 1000 500 400 colorModify 1.5 0 270
+minecraft.ppm mine_add90.ppm 1 1000 500 400 colorModify 1.0 40 90
+minecraft.ppm mine_add180.ppm 1 1000 500 400 colorModify 1.0 40 180
+minecraft.ppm mine_add270.ppm 1 1000 500 400 colorModify 1.0 40 270
+minecraft.ppm mine_vibrant.ppm 1 1000 500 400 colorModify 1.8 0 0
